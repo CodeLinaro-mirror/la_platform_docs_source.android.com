@@ -43,8 +43,10 @@
           </a>
         </div>
         <ul>
-          <li><a href="<?cs var:toroot ?>devices/accessories/headset/specification.html">Specification</a></li>
-          <li><a href="<?cs var:toroot ?>devices/accessories/headset/requirements.html">Requirements</a></li>
+          <li><a href="<?cs var:toroot ?>devices/accessories/headset/plug-headset-spec.html">3.5 mm Headset Spec</a></li>
+          <li><a href="<?cs var:toroot ?>devices/accessories/headset/jack-headset-spec.html">3.5 mm Jack Spec</a></li>
+          <li><a href="<?cs var:toroot ?>devices/accessories/headset/usb-headset-spec.html">USB Headset Spec</a></li>
+          <li><a href="<?cs var:toroot ?>devices/accessories/headset/expected-behavior.html">Expected Behavior</a></li>
           <li><a href="<?cs var:toroot ?>devices/accessories/headset/testing.html">Testing</a></li>
         </ul>
       </li>
@@ -397,9 +399,13 @@
               <span class="en">Display Settings</span></a>
         </div>
         <ul>
+          <li><a href="<?cs var:toroot ?>devices/tech/display/app-shortcuts.html">App Shortcuts</a></li>
+          <li><a href="<?cs var:toroot ?>devices/tech/display/circular-icons.html">Circular Icons</a></li>
           <li><a href="<?cs var:toroot ?>devices/tech/display/dnd.html">Do Not Disturb</a></li>
-          <li><a href="<?cs var:toroot ?>devices/tech/display/multi-window.html">Multi-Window</a></li>
           <li><a href="<?cs var:toroot ?>devices/tech/display/hdr.html">HDR Video</a></li>
+          <li><a href="<?cs var:toroot ?>devices/tech/display/multi-window.html">Multi-Window</a></li>
+          <li><a href="<?cs var:toroot ?>devices/tech/display/night-light.html">Night Light</a></li>
+          <li><a href="<?cs var:toroot ?>devices/tech/display/retail-mode.html">Retail Demo Mode</a></li>
         </ul>
       </li>
 

@@ -59,8 +59,36 @@ Android Open Source Project (AOSP), the upstream Linux kernel, and system-on-chi
     <th>Security Patch Level</th>
  </tr>
  <tr>
-    <td><a href="2016-11-01.html">November 2016</a></td>
+    <td><a href="2017-01-01.html">January 2017</a></td>
     <td>Coming soon
+    </td>
+    <td>January 3, 2017</td>
+    <td>2017-01-01<br>
+        2017-01-05</td>
+ </tr>
+ <tr>
+    <td><a href="2016-12-01.html">December 2016</a></td>
+    <td>
+      <a href="2016-12-01.html">English</a>&nbsp;/
+      <a href="{@docRoot}intl/ja_ALL/security/bulletin/2016-12-01.html">日本語</a>&nbsp;/
+      <a href="{@docRoot}intl/ko_ALL/security/bulletin/2016-12-01.html">한국어</a>&nbsp;/
+      <a href="{@docRoot}intl/ru_ALL/security/bulletin/2016-12-01.html">ру́сский</a>&nbsp;/
+      <a href="{@docRoot}intl/zh-CN_ALL/security/bulletin/2016-12-01.html">中文&nbsp;(中国)</a>&nbsp;/
+      <a href="{@docRoot}intl/zh-TW_ALL/security/bulletin/2016-12-01.html">中文&nbsp;(台灣)</a>
+    </td>
+    <td>December 5, 2016</td>
+    <td>2016-12-01<br>
+        2016-12-05</td>
+ </tr>
+ <tr>
+    <td><a href="2016-11-01.html">November 2016</a></td>
+    <td>
+      <a href="2016-11-01.html">English</a>&nbsp;/
+      <a href="{@docRoot}intl/ja_ALL/security/bulletin/2016-11-01.html">日本語</a>&nbsp;/
+      <a href="{@docRoot}intl/ko_ALL/security/bulletin/2016-11-01.html">한국어</a>&nbsp;/
+      <a href="{@docRoot}intl/ru_ALL/security/bulletin/2016-11-01.html">ру́сский</a>&nbsp;/
+      <a href="{@docRoot}intl/zh-CN_ALL/security/bulletin/2016-11-01.html">中文&nbsp;(中国)</a>&nbsp;/
+      <a href="{@docRoot}intl/zh-TW_ALL/security/bulletin/2016-11-01.html">中文&nbsp;(台灣)</a>
     </td>
     <td>November 7, 2016</td>
     <td>2016-11-01<br>
