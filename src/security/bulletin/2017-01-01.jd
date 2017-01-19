@@ -16,7 +16,7 @@ page.title=Android Security Bulletin—January 2017
     See the License for the specific language governing permissions and
     limitations under the License.
 -->
-<p><em>Published January 03, 2017 | Updated January 05, 2017</em></p>
+<p><em>Published January 03, 2017 | Updated January 12, 2017</em></p>
 
 <p>The Android Security Bulletin contains details of security vulnerabilities
 affecting Android devices. Alongside the bulletin, we have released a security
@@ -362,12 +362,6 @@ issues, as well as the following issues.</p>
   <tr>
    <td>Elevation of privilege vulnerability in Broadcom Wi-Fi driver</td>
    <td>CVE-2016-8464, CVE-2016-8465, CVE-2016-8466</td>
-   <td>Moderate</td>
-   <td>Yes</td>
-  </tr>
-  <tr>
-   <td>Elevation of privilege vulnerability in bootloader</td>
-   <td>CVE-2016-8467</td>
    <td>Moderate</td>
    <td>Yes</td>
   </tr>
@@ -1561,80 +1555,70 @@ October 2016 security bulletins.
   </tr>
   <tr>
     <td>CVE-2016-8438</td>
-    <td>A-31624565**<br>
-        QC-CR#1023638</td>
+    <td>A-31624565**</td>
     <td>Critical</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8442</td>
-    <td>A-31625910**<br>
-        QC-CR#1038173</td>
+    <td>A-31625910**</td>
     <td>Critical</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8443</td>
-    <td>A-32576499**<br>
-        QC-CR#964185</td>
+    <td>A-32576499**</td>
     <td>Critical</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8437</td>
-    <td>A-31623057**<br>
-        QC-CR#1009695</td>
+    <td>A-31623057**</td>
     <td>High</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8439</td>
-    <td>A-31625204**<br>
-        QC-CR#1027804</td>
+    <td>A-31625204**</td>
     <td>High</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8440</td>
-    <td>A-31625306**<br>
-        QC-CR#1036747</td>
+    <td>A-31625306**</td>
     <td>High</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8441</td>
-    <td>A-31625904**<br>
-        QC-CR#1027769</td>
+    <td>A-31625904**</td>
     <td>High</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8398</td>
-    <td>A-31548486**<br>
-        QC-CR#877705</td>
+    <td>A-31548486**</td>
     <td>High</td>
     <td>Nexus 5X, Nexus 6, Nexus 6P, Android One</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-8459</td>
-    <td>A-32577972**<br>
-        QC-CR#988462</td>
+    <td>A-32577972**</td>
     <td>High</td>
     <td>None***</td>
     <td>Qualcomm internal</td>
   </tr>
   <tr>
     <td>CVE-2016-5080</td>
-    <td>A-31115235**<br>
-        QC-CR#1032374</td>
+    <td>A-31115235**</td>
     <td>Moderate</td>
     <td>Nexus 5X</td>
     <td>Qualcomm internal</td>
@@ -2458,45 +2442,6 @@ site</a>.
 </p>
 
 
-<h3 id="eop-in-bootloader">Elevation of privilege vulnerability in
-bootloader</h3>
-<p>
-An elevation of privilege vulnerability in the bootloader could enable a local
-attacker to execute arbitrary modem commands on the device. This issue is rated
-as Moderate because it is a local bypass of user interaction requirements
-(access to functionality that would normally require either user initiation or
-user permission).
-</p>
-
-<table>
-  <col width="19%">
-  <col width="20%">
-  <col width="10%">
-  <col width="23%">
-  <col width="17%">
-  <tr>
-    <th>CVE</th>
-    <th>References</th>
-    <th>Severity</th>
-    <th>Updated Google devices</th>
-    <th>Date reported</th>
-  </tr>
-  <tr>
-    <td>CVE-2016-8467</td>
-    <td>A-30308784*</td>
-    <td>Moderate</td>
-    <td>Nexus 6, Nexus 6P</td>
-    <td>Jun 29, 2016</td>
-  </tr>
-</table>
-<p>
-* The patch for this issue is not publicly available. The update is contained
-in the latest binary drivers for Nexus devices available from the
-<a href="https://developers.google.com/android/nexus/drivers">Google Developer
-site</a>.
-</p>
-
-
 <h3 id="eop-in-binder">Elevation of privilege vulnerability in Binder</h3>
 <p>
 An elevation of privilege vulnerability in Binder could enable a local
@@ -2918,4 +2863,5 @@ belongs. These prefixes map as follows:</p>
  <li>January 03, 2017: Bulletin published.</li>
  <li>January 04, 2017: Bulletin revised to include AOSP links.</li>
  <li>January 05, 2017: Clarified AOSP version number from 7.1 to 7.1.1.</li>
+ <li>January 12, 2017: Removed duplicate entry for CVE-2016-8467.</li>
 </ul>
